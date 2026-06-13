@@ -1,0 +1,7 @@
+tests/SeleniumTestCases.class
+tests/TC04_AddJobApplicationTest.class
+tests/TC06_DeleteJobApplicationTest.class
+tests/TC05_UpdateJobStatusTest.class
+tests/TC01_LoginTest.class
+tests/TC03_RegisterUserTest.class
+tests/TC02_InvalidLoginTest.class

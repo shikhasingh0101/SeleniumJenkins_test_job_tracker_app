@@ -1,0 +1,7 @@
+/Users/shikhasingh/Desktop/My_Projects/Student_job_tracker/StudentJobTracker_Selenium_Framework/src/test/java/tests/SeleniumTestCases.java
+/Users/shikhasingh/Desktop/My_Projects/Student_job_tracker/StudentJobTracker_Selenium_Framework/src/test/java/tests/TC01_LoginTest.java
+/Users/shikhasingh/Desktop/My_Projects/Student_job_tracker/StudentJobTracker_Selenium_Framework/src/test/java/tests/TC02_InvalidLoginTest.java
+/Users/shikhasingh/Desktop/My_Projects/Student_job_tracker/StudentJobTracker_Selenium_Framework/src/test/java/tests/TC03_RegisterUserTest.java
+/Users/shikhasingh/Desktop/My_Projects/Student_job_tracker/StudentJobTracker_Selenium_Framework/src/test/java/tests/TC04_AddJobApplicationTest.java
+/Users/shikhasingh/Desktop/My_Projects/Student_job_tracker/StudentJobTracker_Selenium_Framework/src/test/java/tests/TC05_UpdateJobStatusTest.java
+/Users/shikhasingh/Desktop/My_Projects/Student_job_tracker/StudentJobTracker_Selenium_Framework/src/test/java/tests/TC06_DeleteJobApplicationTest.java
